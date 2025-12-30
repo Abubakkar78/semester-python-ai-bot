@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Result Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>📊 Your Quiz Result</h1>
+<p id="summary"></p>
+<a href="/">🔁 Restart Quiz</a>
+</div>
+<script>
+const r = JSON.parse(localStorage.getItem("result"));
+summary.innerHTML = `
+✅ Correct: ${r.correct}<br>
+❌ Wrong: ${r.wrong}<br>
+🏆 Score: ${r.score}/20
+`;
+</script>
+</body>
+</html>
